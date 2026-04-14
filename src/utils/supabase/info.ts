@@ -1,0 +1,3 @@
+// Supabase project info
+export const projectId = 'amrkrflmxdkiyvngehfw';
+export const publicAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFtcmtyZmxteGRraXl2bmdlaGZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDQ5MDE4NDAsImV4cCI6MjA2MDQ3Nzg0MH0.mWxb9eTsEqLYM5n3mNLh_LhwWwNsIbdRmRv1Qq8S4Ag';
